@@ -19,7 +19,18 @@ One order appeared twice in a CSV. Follow the query, remove the duplicate and ch
 | What changes if I rerun this pipeline? | [DE Arsenal](https://github.com/Meerkatia/de-arsenal) checks transformations and outputs. |
 | What should I review before launch? | [Guardmeerkat](https://github.com/Meerkatia/guardmeerkat) checks application code and configuration. |
 
-## Try Arche in Claude Code
+## Try Arche
+
+Choose your agent and run one of the following in a terminal. [한국어 설치 안내](https://meerkatia.github.io/ko/#install)
+
+### Codex
+
+```sh
+codex plugin marketplace add Meerkatia/skills
+codex plugin add arche@meerkatia
+```
+
+### Claude Code
 
 ```sh
 claude plugin marketplace add Meerkatia/skills
