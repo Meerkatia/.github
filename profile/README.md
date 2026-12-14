@@ -2,24 +2,24 @@
 
 # Meerkatia
 
-Open-source tools for developers working with code, data and AI agents.
+Open-source skills for Claude Code and Codex. Trace SQL changes, query source data, run pipelines and check app code before release.
 
 [Get started](https://meerkatia.github.io/) · [한국어](https://meerkatia.github.io/ko/) · [Plugin marketplace](https://github.com/Meerkatia/skills)
 
-## Why did revenue drop by $17?
+## One duplicate order added $17 to sales
 
 One order appeared twice in a CSV. Follow the query, remove the duplicate and check the result on a second run.
 
-[Watch the 30-second demo](https://meerkatia.github.io/#demo) · [Reproduce it locally](https://github.com/Meerkatia/meerkatia.github.io/tree/main/_demo)
+[Inspect the duplicate order](https://meerkatia.github.io/#demo) · [Reproduce it locally](https://github.com/Meerkatia/meerkatia.github.io/tree/main/_demo)
 
 | Start with a question | Tool |
 | --- | --- |
-| Where does this number come from? | [Arche](https://github.com/Meerkatia/arche) maps files and dependencies. |
-| What is in the source data? | [Fons](https://github.com/Meerkatia/fons) runs read-only queries. |
-| What changes if I rerun this pipeline? | [DE Arsenal](https://github.com/Meerkatia/de-arsenal) checks transformations and outputs. |
-| What should I review before launch? | [Guardmeerkat](https://github.com/Meerkatia/guardmeerkat) checks application code and configuration. |
+| Where does this number come from? | [arche](https://github.com/Meerkatia/arche) maps files and dependencies. |
+| What is in the source data? | [fons](https://github.com/Meerkatia/fons) runs read-only queries. |
+| What changes if I rerun this pipeline? | [de arsenal](https://github.com/Meerkatia/de-arsenal) checks transformations and outputs. |
+| What should I review before launch? | [guardmeerkat](https://github.com/Meerkatia/guardmeerkat) checks application code and configuration. |
 
-## Try Arche
+## Try arche
 
 Choose your agent and run one of the following in a terminal. [한국어 설치 안내](https://meerkatia.github.io/ko/#install)
 
